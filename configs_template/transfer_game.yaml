@@ -1,0 +1,6 @@
+ssh_host: HOST123
+ssh_user: myuser456
+max_workers: 16
+win_base_dir: 'D:\SteamLibrary\steamapps\common'
+steamos_base_dir: /home/deck/.local/share/Steam/steamapps/common
+config_yaml_path: /home/deck/.config/SLSsteam/config.yaml
